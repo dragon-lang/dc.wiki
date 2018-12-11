@@ -25,3 +25,4 @@ Initially the fork will be in a "transitionary period" where changes will be mor
 
 ### Should not be merged
 - deprecations
+- breaking changes
