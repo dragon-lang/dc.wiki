@@ -26,3 +26,5 @@ Initially the fork will be in a "transitionary period" where changes will be mor
 ### Should not be merged
 - deprecations
 - breaking changes
+
+Note that new features/breaking changes can be added if they are put behind feature options (see https://github.com/dragon-lang/dc/issues/61 for more detail)
